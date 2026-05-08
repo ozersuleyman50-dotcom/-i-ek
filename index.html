@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ffd6e7, #ffeaf2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      padding: 40px 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      align-items: center;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .photo-card {
+      background: rgba(255,255,255,0.35);
+      backdrop-filter: blur(10px);
+      border-radius: 28px;
+      padding: 18px;
+      box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .photo-card:hover {
+      transform: scale(1.02);
+    }
+
+    .photo-card img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 22px;
+      display: block;
+      object-fit: cover;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .photo-card img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="photo-card">
+      <img src="WhatsApp Image 2026-05-08 at 10.24.10.jpeg" alt="Fotoğraf 1">
+    </div>
+
+    <div class="photo-card">
+      <img src="WhatsApp Image 2026-05-08 at 10.26.12.jpe
